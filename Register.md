@@ -1,4 +1,5 @@
 ### POST
+### endpoint : /register
 ### payload : 
 `
 {
