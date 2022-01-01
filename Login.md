@@ -1,4 +1,5 @@
-## laravel sanctum login
+### laravel sanctum login
+### Endpoint : /login
 payload : 
 `
 {
