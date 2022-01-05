@@ -1,6 +1,10 @@
+### successful response
 {
-    "data": [],
-    "total": 10,
+    "data": [json_data_here],
+    "total": 30,
+    "per_page": 5,
+    "total_page": 6,
     "page": 1,
-    "per_page": 10
+    "status_code": 200
 }
+
