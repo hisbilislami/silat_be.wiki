@@ -3,8 +3,10 @@
 `api/department/get?offset=0&per_page=10&query=test`
 ## INSERT
 ### POST
-[x] url : `api/department/insert`
-[x] payload : `[{
+* URL
+> `api/department/insert`
+* Payload : 
+> `[{
 "code": "tst",
 "name": "test department",
 "letter_code": "ixlaksdf/laksdfjl",
