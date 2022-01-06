@@ -1,5 +1,6 @@
 ## GET ALL DATA
 ### GET
+* URL
 > `api/information/get?offset=0&per_page=10&query=informasi`
 ## INSERT
 ### POST
