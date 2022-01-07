@@ -1,6 +1,6 @@
 ## GET ALL DATA
 ### GET
-`api/events/get?offset=0&per_page=10&query=test`
+`api/events/get?offset=0&per_page=10&query=nama`
 ## INSERT
 ### POST
 * URL
