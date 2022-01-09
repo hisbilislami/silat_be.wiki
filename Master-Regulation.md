@@ -9,6 +9,7 @@
 > `[{
 "code": "kode",
 "name": "nama",
+"files": "file.pdf",
 }]`
 ## UPDATE
 ### PUT
@@ -19,6 +20,7 @@
 "id": 1,
 "code": "kode",
 "name": "nama",
+"files": "file.pdf",
 }]`
 ## DELETE
 ### DELETE
