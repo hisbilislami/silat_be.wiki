@@ -1,7 +1,7 @@
 ## GET ALL DATA
 ### GET
 * URL
-> `api/occupation/get?offset=0&per_page=10&query=informasi`
+> `api/occupation/get?offset=0&per_page=10&query=nama`
 ## INSERT
 ### POST
 * URL
